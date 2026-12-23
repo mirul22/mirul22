@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-labelledby="t">
+  <title id="t">Amirul Ikmal, full-stack and AI engineer in Malaysia. The agent drafts, code checks it, a person approves.</title>
+  <style>
+    text { font: 21px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f4f4f5 }
+    .name { font-size: 44px; font-weight: 600; letter-spacing: -1px }
+    .sub { fill: #a1a1aa }
+    .line { stroke: #2b313a }
+    .ring { fill: none; stroke: #5b626c; stroke-width: 1.5 }
+    .disc { fill: #57b894 }
+    .check { fill: none; stroke: #0d1117; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
+    .tick { animation: tick .35s ease-out both }
+    @keyframes tick { from { opacity: 0; transform: scale(.5) } }
+    @media (prefers-reduced-motion: reduce) { .tick { animation: none } }
+    /* Phones show this about 300px wide, so draw everything larger there. */
+    @media (max-width: 480px) {
+      .who { transform: translate(-9px, -32px) scale(1.25) }
+      .list { transform: translate(-165px, -25px) scale(1.25) }
+    }
+  </style>
+  <rect x=".5" y=".5" width="719" height="199" rx="16" fill="#151b23" class="line"/>
+  <g class="who">
+  <text x="36" y="90" class="name">Amirul Ikmal</text>
+  <text x="37" y="125" class="sub">Full-stack and AI engineer</text>
+  <text x="37" y="153" class="sub">Malaysia</text>
+  </g>
+  <g class="list">
+  <g transform="translate(454 52)">
+    <circle r="11" class="ring"/>
+    <g class="tick" style="animation-delay:.6s"><circle r="11.75" class="disc"/><path d="M-5 .5-1.5 4 5-3.5" class="check"/></g>
+    <text x="26" y="7">The agent drafts</text>
+    <path d="M26 24H230" class="line"/>
+  </g>
+  <g transform="translate(454 100)">
+    <circle r="11" class="ring"/>
+    <g class="tick" style="animation-delay:1.3s"><circle r="11.75" class="disc"/><path d="M-5 .5-1.5 4 5-3.5" class="check"/></g>
+    <text x="26" y="7">Code checks it</text>
+    <path d="M26 24H230" class="line"/>
+  </g>
+  <g transform="translate(454 148)">
+    <circle r="11" class="ring"/>
+    <g class="tick" style="animation-delay:2s"><circle r="11.75" class="disc"/><path d="M-5 .5-1.5 4 5-3.5" class="check"/></g>
+    <text x="26" y="7">A person approves</text>
+  </g>
+  </g>
+</svg>
