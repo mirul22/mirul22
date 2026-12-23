@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-labelledby="t">
-  <title id="t">Amirul Ikmal, full-stack and AI engineer in Malaysia. The agent drafts, code checks it, a person approves.</title>
+  <title id="t">Amirul Ikmal, full-stack and AI engineer in Malaysia. 9 years in production, backends in Go, AI that asks first.</title>
   <style>
     text { font: 21px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f4f4f5 }
     .name { font-size: 44px; font-weight: 600; letter-spacing: -1px }
@@ -27,19 +27,19 @@
   <g transform="translate(454 52)">
     <circle r="11" class="ring"/>
     <g class="tick" style="animation-delay:.6s"><circle r="11.75" class="disc"/><path d="M-5 .5-1.5 4 5-3.5" class="check"/></g>
-    <text x="26" y="7">The agent drafts</text>
+    <text x="26" y="7">9 years in production</text>
     <path d="M26 24H230" class="line"/>
   </g>
   <g transform="translate(454 100)">
     <circle r="11" class="ring"/>
     <g class="tick" style="animation-delay:1.3s"><circle r="11.75" class="disc"/><path d="M-5 .5-1.5 4 5-3.5" class="check"/></g>
-    <text x="26" y="7">Code checks it</text>
+    <text x="26" y="7">Backends in Go</text>
     <path d="M26 24H230" class="line"/>
   </g>
   <g transform="translate(454 148)">
     <circle r="11" class="ring"/>
     <g class="tick" style="animation-delay:2s"><circle r="11.75" class="disc"/><path d="M-5 .5-1.5 4 5-3.5" class="check"/></g>
-    <text x="26" y="7">A person approves</text>
+    <text x="26" y="7">AI that asks first</text>
   </g>
   </g>
 </svg>

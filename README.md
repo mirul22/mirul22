@@ -2,7 +2,7 @@
   <a href="https://www.amirulikmal.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <img src="assets/hero-light.svg" width="100%" alt="Amirul Ikmal, full-stack and AI engineer in Malaysia. The agent drafts, code checks it, a person approves.">
+      <img src="assets/hero-light.svg" width="100%" alt="Amirul Ikmal, full-stack and AI engineer in Malaysia. 9 years in production, backends in Go, AI that asks first.">
     </picture>
   </a>
 </p>
