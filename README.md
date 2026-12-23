@@ -9,7 +9,7 @@
 
 I've built everything from government systems in Malaysia to the tools AI agents use on a US logistics platform.
 
-Almost all of that code is private: about 2,400 of my 2,470 contributions in the year to December 2026 were in private repos. So here is what it does.
+Almost all of that code is private: about 2,400 of my 2,500 contributions in the year to December 2026 were in private repos. So here is what it does.
 
 | Where | What I built |
 |---|---|
@@ -21,14 +21,19 @@ Almost all of that code is private: about 2,400 of my 2,470 contributions in the
 ### Code you can read
 
 - **[strata-ops-copilot](https://github.com/mirul22/strata-ops-copilot)** answers building-rule questions in English and Malay, and cites the source. An agent drafts repair tickets that only a manager can approve. The right source came first in 35 of 36 test questions, on synthetic data.
+- **[go-bump-check](https://github.com/mirul22/go-bump-check)** is an MCP server that tells a coding agent what a Go module upgrade would break, without touching the project. Tried on GitHub's own MCP server, it found 24 errors where `go build` stops at 10.
 - **[ai-engineering-field-guide](https://github.com/mirul22/ai-engineering-field-guide)** explains how good AI systems are built, tested, secured and run. 19 short chapters in plain English, with sources.
 - **[portfolio](https://github.com/mirul22/portfolio)** is the source of [amirulikmal.com](https://www.amirulikmal.com), in Next.js 16 and React 19.
+
+One fix merged into someone else's open-source project:
+
+- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7518)** runs background AI agents. With Google's Antigravity as the engine, one tool with a regex that Go can't compile could cost the agent all its tools. Now only that regex is left out.
 
 And five short files to copy:
 
 - **[agent_approval.py](https://gist.github.com/mirul22/af4cb563c330493bfe08e0fd24a18876)** lets an AI agent suggest a change that only a manager can approve. Refused tries stay in the log.
 - **[mask_malaysian_ids.py](https://gist.github.com/mirul22/2e69bbeca01e73e16f2ee8a01e923f0f)** hides Malaysian IC and phone numbers before text goes to an LLM.
-- **[go-bump-check.sh](https://gist.github.com/mirul22/6fcda0400f0aa7d396d2e06c0c44ebc3)** shows which code stops compiling if you upgrade a Go module, without changing your project.
+- **[go-bump-check.sh](https://gist.github.com/mirul22/6fcda0400f0aa7d396d2e06c0c44ebc3)** is a smaller go-bump-check: one shell script, no MCP server.
 - **[theme-toggle.tsx](https://gist.github.com/mirul22/8f41f75730399c5068f673a7dfec771d)** is a light and dark button for Next.js that shows the right icon from the first paint.
 - **[github-readme-header.md](https://gist.github.com/mirul22/202a63a79e84dc6209806457ff2cfdbb)** explains the header on this page: an SVG that follows dark mode and stays readable on phones.
 
