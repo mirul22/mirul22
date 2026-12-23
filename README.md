@@ -7,7 +7,7 @@
   </a>
 </p>
 
-I build Go backends and the AI agents that run on them. 9 years in production, from government systems in Malaysia to a US logistics platform.
+I've built everything from government systems in Malaysia to the tools AI agents use on a US logistics platform.
 
 Almost all of that code is private: about 2,400 of my 2,470 contributions in the year to December 2026 were in private repos. So here is what it does.
 
