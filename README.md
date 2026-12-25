@@ -15,7 +15,7 @@ Almost all of that code is private: about 2,400 of my 2,500 contributions in the
 |---|---|
 | **[Vorto](https://www.amirulikmal.com/work/vorto)**<br>Software Engineer, 2024 to 2026 | 31 MCP tools on a Go server, so LLM agents can work on a US logistics platform. An auto-dispatch job that replaced assigning preload orders by hand. 60+ security fixes merged. |
 | **[Certava](https://certava.ai)**<br>Technical Co-Founder | A platform that shows a company what is missing before its ISO audit. Backed by about RM100k from Cradle Fund. |
-| **[KatalogKu](https://katalogku.my)**<br>Solo builder | Free online catalog with WhatsApp ordering. 162 registered sellers, 726 orders and RM18k+ in completed sales (Nov 2026). |
+| **[KatalogKu](https://katalogku.my)**<br>Solo builder | Free online catalog with WhatsApp ordering. 182 registered sellers, 825 orders and RM21k+ in completed sales (Dec 2026). |
 | **[Kirabaki](https://kirabaki.my)**<br>Solo builder | Bookkeeping bot on WhatsApp, in Malay. Turns texts, receipt photos and voice notes into sales entries. In a free pilot. |
 
 ### Code you can read
@@ -25,9 +25,10 @@ Almost all of that code is private: about 2,400 of my 2,500 contributions in the
 - **[ai-engineering-field-guide](https://github.com/mirul22/ai-engineering-field-guide)** explains how good AI systems are built, tested, secured and run. 19 short chapters in plain English, with sources.
 - **[portfolio](https://github.com/mirul22/portfolio)** is the source of [amirulikmal.com](https://www.amirulikmal.com), in Next.js 16 and React 19.
 
-One fix merged into someone else's open-source project:
+Two fixes merged into other people's open-source projects:
 
 - **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7518)** runs background AI agents. With Google's Antigravity as the engine, one tool with a regex that Go can't compile could cost the agent all its tools. Now only that regex is left out.
+- **[AI Connect](https://github.com/tensorpass/aiconnect/pull/1197)** adds an AI chat to a website. Keyboard users who tabbed to the chat button lost their place while the chat loaded, so Enter did nothing. Now Enter opens the chat.
 
 And five short files to copy:
 
