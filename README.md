@@ -17,6 +17,7 @@ Almost all of that code is private: about 2,400 of my 2,500 contributions in the
 | **[Certava](https://certava.ai)**<br>Technical Co-Founder | A platform that shows a company what is missing before its ISO audit. Backed by about RM100k from Cradle Fund. |
 | **[KatalogKu](https://katalogku.my)**<br>Solo builder | Free online catalog with WhatsApp ordering. 182 registered sellers, 825 orders and RM21k+ in completed sales (Dec 2026). |
 | **[Kirabaki](https://kirabaki.my)**<br>Solo builder | Bookkeeping bot on WhatsApp, in Malay. Turns texts, receipt photos and voice notes into sales entries. In a free pilot. |
+| **[Rimba Gila](https://www.amirulikmal.com/rimbagila)**<br>Solo builder, with Claude Code | Free 3D multiplayer board game in Malay that runs in the browser, with 3 maps, 10 mini games and 18 animals. Online, the server plays the same game as referee, and a bot takes over when someone disconnects. |
 
 ### Code you can read
 
